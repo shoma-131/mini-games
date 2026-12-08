@@ -1,4 +1,4 @@
-const answer = Math.floor(Math.random()*100)+1;
+let answer = Math.floor(Math.random()*100)+1;
 
 const button = document.getElementById("button");
 button.addEventListener("click", function(){
@@ -14,4 +14,12 @@ button.addEventListener("click", function(){
     } else if (guess > answer) {
         message.textContent = "The answer is Lower! Try again!";
     }
+});
+const resetButton = document.getElementById("reset");
+resetButton.addEventListener("click", function(){
+    const guessInput = document.getElementById("guess");
+    const message = document.getElementById("message");
+    guessInput.value = "";
+    message.textContent = "";
+    answer = Math.floor(Math.random()*100)+1;
 });
