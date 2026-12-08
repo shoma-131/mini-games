@@ -1,5 +1,5 @@
 const answer = Math.floor(Math.random()*100)+1;
-
+console.log(answer);
 
 const button = document.getElementById("button");
 button.addEventListener("click", function(){
