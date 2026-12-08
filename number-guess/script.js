@@ -1,4 +1,4 @@
-const answer = Math.floor(Math.random()*100)+1;
+let answer = Math.floor(Math.random()*100)+1;
 
 const button = document.getElementById("button");
 button.addEventListener("click", function(){
