@@ -1,5 +1,4 @@
 const answer = Math.floor(Math.random()*100)+1;
-console.log(answer);
 
 const button = document.getElementById("button");
 button.addEventListener("click", function(){
@@ -14,8 +13,5 @@ button.addEventListener("click", function(){
         message.textContent = "The answer is Higher! Try again!";
     } else if (guess > answer) {
         message.textContent = "The answer is Lower! Try again!";
-    } else {
-        message.textContent = "Please enter a valid number!";
     }
-    console.log(guess);
 });
