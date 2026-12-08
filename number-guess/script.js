@@ -15,3 +15,11 @@ button.addEventListener("click", function(){
         message.textContent = "The answer is Lower! Try again!";
     }
 });
+const resetButton = document.getElementById("reset");
+resetButton.addEventListener("click", function(){
+    const guessInput = document.getElementById("guess");
+    const message = document.getElementById("message");
+    guessInput.value = "";
+    message.textContent = "";
+    answer = Math.floor(Math.random()*100)+1;
+});
