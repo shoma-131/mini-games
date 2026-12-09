@@ -3,7 +3,7 @@ body {
     text-align: center;
 }
 
-#board {
+#game-board {
     display: grid;
     grid-template-columns: repeat(4, 80px);
     gap: 10px;
