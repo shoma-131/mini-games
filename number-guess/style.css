@@ -1,13 +1,13 @@
 body {
     background-color: #f0f0f0;
-    color: #333333;
+    color: #914848;
     font-family: Arial, sans-serif;
     text-align: center;
 }
 
 h1 {
     font-size: 2rem;
-    color: #4CAF50;
+    color: #046107;
 }
 
 .game {
@@ -27,7 +27,7 @@ input, button {
 }
 
 button:hover {
-    background-color:#ffd966;
+    background-color:#b69532;
     cursor: pointer;
 }
 
