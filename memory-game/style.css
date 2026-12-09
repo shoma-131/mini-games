@@ -22,3 +22,7 @@ body {
     justify-content: center;
     align-items: center;
 }
+.card.open {
+    background-color: #f0e9e9;
+    color: black;
+}
