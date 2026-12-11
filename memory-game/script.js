@@ -8,15 +8,14 @@ for (let i = faces.length - 1; i > 0; i--) {
 }
 
 const cards = document.querySelectorAll(".card");
+let firstCard = null;
+let lock = false;
+let matchedCount = 0;
+const message = document.getElementById("message");
+
 cards.forEach(function (card, index) {
     card.dataset.face = faces[index];
 
-    let firstCard = null;
-    let lock = false;
-    let matchedCount = 0;
-    const message = document.getElementById("message");
-
-// 各カードのクリック処理の中身
 card.addEventListener("click", function () {
     if (lock || card.classList.contains("open")) {
         return;
